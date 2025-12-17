@@ -1,0 +1,14 @@
+import pandas as pd
+import numpy as np
+
+candidate_list = {'name':['Ali ','Aariz','Rayyan','Tariq','Mikaeel','Farooq','Zayyan','John','Jack','Joshua'],
+                  'Role': ['CEO','CMO','CTO','COO','HR','Marketing','Finaces','ACCOUNTANT','Projects manager','Apprentice'],
+                  'Salary':[300,250,350,750,650,550,450,850,920,940]}
+                
+Labels = ['I','II','III','IV','V','VI','VII','VIII','IX','X']
+
+print("The Roles in our company")
+
+df = pd.DataFrame(candidate_list)
+
+print(df)
